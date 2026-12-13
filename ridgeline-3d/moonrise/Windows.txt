@@ -1,0 +1,64 @@
+MOONRISE   /   Windows 64-bit (Intel / AMD)
+
+Nederlands
+Kies 'Alles uitpakken' en open Moonrise.exe in de uitgepakte map.
+Je hoeft niets te installeren. De game is in het Engels.
+
+WASD    Lopen                  Shift    Rennen
+Muis    Rondkijken             V        Camerastand wisselen
+J       Kaart en spellen       E        Praten, spelen of uitrusten
+F       Lantaarnwandeling      F1       Alle toetsen
+Esc     Pauzeren of afsluiten
+
+Het winterverhaal
+I en dan 1   Loop naar het meer. Druk op Q om te schaatsen.
+Spatie       Start of stop een ronde. Shift geeft vaart, Ctrl remt.
+             Volg de gouden ring. De zilveren ring geeft de volgende bocht aan.
+I en dan 2   Loop naar de berghut. Druk op Q om te ijsklimmen.
+A of D       Druk op de toets of klik op het doel zodra het oplicht.
+             Mint kost minder energie. Goud levert meer punten op.
+J            Terug naar het pad. Met T praat je met de dorpsbewoners.
+
+Na beide ijsuitdagingen vind je Ivo met I en dan 3. Kies in het gesprek
+optie 2 om het baken aan te steken. Brandt ook de kerstboom? Ga dan met
+Home terug naar Pip en lees de brief met L. Spatie herhaalt het liedje.
+
+De dorpsspellen
+T opent een gesprek. Druk bij Ari, Nell of Bo op E om te spelen.
+Kies bij Nell eerst 1 en dan E voor een rustiger tempo.
+G toont of verbergt het blauwe licht tijdens Lantern Rush.
+
+Tip voor je eerste wandeling
+Druk op J, dan F en daarna 1 om naar het meer te lopen.
+Druk aan het einde van de steiger op E om van het uitzicht te genieten.
+
+English
+Choose 'Extract All', then open Moonrise.exe in the extracted folder.
+No installation is needed. Guide.md contains the full English guide.
+
+Village games
+Press T to talk to Ari, Nell or Bo, then E to play.
+With Nell, choose 1 before E for a slower song.
+G shows or hides the blue pace light in Lantern Rush.
+
+WASD    Walk                   Shift    Run
+Mouse   Look around            V        Switch view
+J       Map and games          E        Talk, play or rest
+F       Lantern walk           F1       Controls
+Esc     Pause or quit
+
+The winter story
+I then 1     Walk to the lake. Q puts on your skates.
+Space        Start or stop a lap. Shift pushes harder, Ctrl brakes.
+             Follow the gold ring. Silver shows the next turn.
+I then 2     Walk to the lodge. Q starts the ice climb.
+A or D       Press the key or click a target as it lights up.
+             Mint uses less stamina. Gold earns more points.
+J            Back to the trail. Use T to talk to villagers.
+
+After both ice challenges, press I then 3 to find Ivo. Choose 2 when
+talking to him to light the beacon. Once the tree is lit too, press Home
+on the trail to visit Pip. L opens the letter. Space replays your tune.
+
+For a first walk, press J, then F, then 1 to visit the lake.
+Press E at the end of the pier to watch the water.

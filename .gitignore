@@ -1,0 +1,15 @@
+# Local Godot editor and build products
+/.tools/
+/*.x86_64
+/*.exe
+/*.zip
+/*.pck
+.godot/
+*.tmp
+.DS_Store
+
+# The earlier standalone browser prototype is kept locally.
+/src/
+/assets/
+/build.mjs
+/index.html
